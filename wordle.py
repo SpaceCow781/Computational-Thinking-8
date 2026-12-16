@@ -1,12 +1,12 @@
 import random
 
 # Pick a word at random
-word_list = ["heart","loopy","goopy","audio","laugh","trial","mango","sandy","fears","tears","child","green","ropes","round","sound","mound"]
+word_list = ["heart","trick","grain","audio","drawn","trial","mango","sandy","space","heard","child","trail","ropes","round","sound","mound"]
 hidden_word = random.choice(word_list)
 
 
 # Guess a word
-print(f"Guess your word, kid! It's totally not {hidden_word}!")
+print("Guess your word, kid!!")
 guess_word = input()
 output = ""
 
@@ -58,7 +58,7 @@ if output == "🟩🟩🟩🟩🟩":
 if output != "🟩🟩🟩🟩🟩":
 
         # 2nd Try
-    print(f"Try again! Just to clarify, the answer isn't {hidden_word}!")
+    print(f"Try again!")
     guess_word = input()
     output = ""
 
@@ -109,7 +109,7 @@ if output == "🟩🟩🟩🟩🟩":
 if output != "🟩🟩🟩🟩🟩":
 
     # 3nd Try
-        print(f"Last try! And for the final time, the guess isn't {hidden_word}!")
+        print(f"Last try!")
         guess_word = input()
         output = ""
 
